@@ -1,0 +1,11 @@
+{
+  "name": "@your/openapi-types",
+  "version": "0.1.0",
+  "description": "Mock OpenAPI types package for development",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist/**/*",
+    "schema-manifest.json"
+  ]
+}
